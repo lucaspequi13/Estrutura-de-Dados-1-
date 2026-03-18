@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>imagens/add.png</file>
+        <file>imagens/arvore.png</file>
+        <file>imagens/delete.png</file>
+        <file>imagens/logo.png</file>
+        <file>imagens/remove.png</file>
+        <file>imagens/view.png</file>
+        <file>imagens/busca.png</file>
+        <file>imagens/mostrar.png</file>
+    </qresource>
+</RCC>

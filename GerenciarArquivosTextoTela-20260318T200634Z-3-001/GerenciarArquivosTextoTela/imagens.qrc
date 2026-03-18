@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/imgs">
+        <file>imagens/busca.png</file>
+        <file>imagens/f1.png</file>
+        <file>imagens/mostrar.png</file>
+        <file>imagens/logo.png</file>
+    </qresource>
+</RCC>

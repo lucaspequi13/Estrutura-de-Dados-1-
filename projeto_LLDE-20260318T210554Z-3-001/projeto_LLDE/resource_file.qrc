@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/imgs">
+        <file>imagens/informacoes.png</file>
+        <file>imagens/mais-pequeno.png</file>
+        <file>imagens/menos-pequeno.png</file>
+    </qresource>
+</RCC>

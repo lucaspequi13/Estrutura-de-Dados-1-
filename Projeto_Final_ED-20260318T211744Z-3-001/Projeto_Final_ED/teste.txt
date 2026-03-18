@@ -1,0 +1,8 @@
+1. Não, apenas a classe derivada tem acesso aos membros da classe base
+2. Sim, desde que não sejam privados
+3. Basta declará-lo como privado
+4. O construtor do objeto Gamma chamará o construtor Betha, que chamará o Alpha. Porém, serão executados de forma contrária: Alpha, Betha, Gamma
+5. Sim, através do Polimorfismo. O mesmo é importante para melhorar a eficiência do código, uma vez que não precisamos declarar outro objeto, basta referenciá-lo no da classe base
+6. um método virtual puro é um método de uma classe que é apenas declarado, e não há código. Este método será herdado e obrigatoriamente precisa ser implementado por suas classes derivadas. Uma classe abstrata é uma classe que apresenta tanto métodos implementados quanto não implementados, apenas com cabeçalho. A classe abstrata não pode ser instanciada;
+7. Não. Apenas classes concretas podem ser instanciadas
+8. Uma interface é como um contrato. A não implementação de um método virtual puro em uma classe interface obriga seus filhos a implementá-lo e, ao chamar o método, por ser virtual, o código executado será o implementado na classe derivada.
